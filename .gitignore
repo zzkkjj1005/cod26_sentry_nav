@@ -1,0 +1,15 @@
+# ROS 2 colcon build outputs
+build/
+install/
+log/
+
+# Livox-SDK2 local build & compiled helper binaries
+deps/Livox-SDK2/build/
+tools/lidar_reboot
+
+# Python & editor artifacts
+**/__pycache__/
+*.pyc
+*.swp
+*.swo
+.vscode/
